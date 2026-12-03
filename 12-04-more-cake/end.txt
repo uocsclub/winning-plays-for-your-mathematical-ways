@@ -1,0 +1,9 @@
+    December 4th: Cake
+    vim:se sw=4 fdm=indent:
+
+Have a good week!
+=================
+
+This may be the last book club of the year, so if so, happy holidays!
+
+../graphics/poster.png

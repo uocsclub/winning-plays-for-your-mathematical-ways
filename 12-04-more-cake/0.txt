@@ -1,0 +1,12 @@
+    December 4th: Cake
+    vim:se sw=4 fdm=indent:
+    ../graphics/poster.png
+
+CS BOOK CLUB!!
+==============
+
+Today: two types of cake...
+
+numbertree.png
+
+Also: do we want to continue during exam period?

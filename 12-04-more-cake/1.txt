@@ -1,0 +1,11 @@
+    December 4th: Cake
+    vim:se sw=4 fdm=indent:
+
+Cutcake
+=======
+
+Rita and her brother Lefty decide to play a game breaking the cookies up.Lefty will cut any rectangle into two smaller ones north-south, and Rita will cut some rectangle east-west. Whenever one child can't move, they are the loser.
+
+cutcaketable.png
+
+Example: what is the value of the 5 x 10 rectangle?

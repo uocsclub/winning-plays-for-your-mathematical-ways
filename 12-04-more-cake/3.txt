@@ -1,0 +1,14 @@
+    December 4th: Cake
+    vim:se sw=4 fdm=indent:
+
+Maundy Cake
+===========
+
+Every Maundy Thursday Lefty and Rita play a different cake-cutting game, in which Lefty's move is to divide one cake into /any/ number of /equal/ pieces, using vertical cuts, while Rita does likewise with horizontal cuts.
+
+maundycaketable.png
+
+Example: what is the value of the 5 x 12 rectangle?
+
+		Answer
+		maundy5x12answer.png

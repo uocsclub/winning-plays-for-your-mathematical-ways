@@ -1,0 +1,20 @@
+    December 4th: Cake
+    vim:se sw=4 fdm=indent:
+
+Cutcake
+=======
+
+Left north/south, Right east/west
+
+cutcaketable.png
+
+Example: what is the value of the 5 x 10 rectangle?
+
+		Answer
+		Left can split it into 1+9, 2+8, 3+7, 4+6, 5+5
+		From the table, these have values -4+1, -1+1, -1+0, 0+0, 0+0
+
+		Right can split it into 1+4, 2+3
+		These have values 9+1, 4+4
+
+		So, {-3,0,-1,0,0|10,8} = {0|8} = 1.

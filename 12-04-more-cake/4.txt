@@ -1,0 +1,11 @@
+    December 4th: Cake
+    vim:se sw=4 fdm=indent:
+
+Cutcake and Maundy Cake
+=======================
+
+cutcaketable.png
+
+maundycaketable.png
+
+What patterns can we spot?
